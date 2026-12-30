@@ -1,0 +1,7 @@
+/vendor/
+.env
+.env.backup
+.DS_Store
+Thumbs.db
+/.idea/
+/.vscode/

@@ -1,0 +1,21 @@
+{
+    "name": "student/practical-12",
+    "type": "project",
+    "description": "A student profile for the Laravel MVC practical.",
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.0"
+        },
+        "preferred-install": "dist",
+        "sort-packages": true
+    }
+}

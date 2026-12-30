@@ -1,0 +1,44 @@
+PRACTICAL 12    |    Laravel    |    Student Details
+
+RUN ON WINDOWS
+
+1. Right-click the ZIP and choose Extract All. Use a short path like C:\Lab.
+2. Open StudentApp and double-click START.bat.
+3. When the server starts, open http://127.0.0.1:8000 in your browser.
+   If the window shows another port, use the address it displays.
+4. Leave that window open while you use the page. Press Ctrl+C to stop.
+
+You need PHP 8.2 or newer. START.bat checks C:\xampp\php\php.exe and
+then looks for PHP on your PATH. The Laravel packages are in the ZIP.
+You can leave Apache and MySQL off.
+
+WHAT TO TRY
+
+You will see Tanush Sharma, roll number 2512023, CSE and GCET Jammu.
+Click "Show Aman's details". The name changes to Aman.
+Click "Back to my details" to see the original name again.
+
+Try changing Aman to Riya in the address bar and pressing Enter.
+The page uses the name in the address. The branch and college stay the same.
+
+HOW IT WORKS
+
+1. routes/web.php
+   The route matches the address and calls show() in the controller.
+2. app/Http/Controllers/StudentController.php
+   The controller uses the name from the address, or Tanush Sharma
+   on the home page. You can change the default name here.
+3. app/Models/User.php
+   The model holds the student's details for this page. Nothing is saved
+   in a database.
+4. resources/views/student.blade.php
+   The view displays the details. Blade fills in {{ $student->name }}
+   with the name the controller provided.
+
+VIVA
+
+MVC stands for Model, View and Controller. Here the model holds the data,
+the view displays it and the controller passes the data to the view.
+
+If you use GitHub, keep .env private. The included .gitignore skips .env
+and vendor. After a fresh Git clone, run composer install before START.bat.
